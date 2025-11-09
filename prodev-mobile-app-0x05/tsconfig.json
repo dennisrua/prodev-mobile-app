@@ -1,0 +1,38 @@
+{
+<<<<<<< HEAD
+  "compilerOptions": {
+    "baseUrl": ".",
+=======
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+>>>>>>> 41a8e9e905729263e472410294ff78a7d907ca3e
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+<<<<<<< HEAD
+    },
+    "strict": true,
+    "allowJs": true,
+    "jsx": "react-native",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "ignoreDeprecations": "6.0"
+=======
+    }
+>>>>>>> 41a8e9e905729263e472410294ff78a7d907ca3e
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+<<<<<<< HEAD
+  ],
+  "extends": "expo/tsconfig.base"
+=======
+  ]
+>>>>>>> 41a8e9e905729263e472410294ff78a7d907ca3e
+}
